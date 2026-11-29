@@ -1,6 +1,6 @@
-# Daily Research Summary (2026-11-28)
+# Daily Research Summary (2026-11-29)
 
-Generated at: `2026-11-28 22:01:19 UTC`
+Generated at: `2026-11-29 22:01:31 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
@@ -33,8 +33,8 @@ Generated at: `2026-11-28 22:01:19 UTC`
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `thinkingmachines/Inkling-2-Mini` | `image-text-to-text` | 6597 | 177012 | [Link](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
-| `unsloth/Inkling-2-Mini-GGUF` | `image-text-to-text` | 1680 | 3621301 | [Link](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) |
-| `prism-ml/Ternary-Bonsai-2.5-27B-GGUF` | `text-generation` | 727 | 473980 | [Link](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) |
-| `SulphurAI/Sulphur-3` | `N/A` | 1448 | 759937 | [Link](https://huggingface.co/SulphurAI/Sulphur-3) |
-| `AtomicChat/Inkling-2-Mini-Uncensored-GGUF` | `image-text-to-text` | 1097 | 1297386 | [Link](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF) |
+| `thinkingmachines/Inkling-2-Mini` | `image-text-to-text` | 6745 | 211843 | [Link](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| `prism-ml/Ternary-Bonsai-2.5-27B-GGUF` | `text-generation` | 850 | 554366 | [Link](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) |
+| `unsloth/Inkling-2-Mini-GGUF` | `image-text-to-text` | 1748 | 3926671 | [Link](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) |
+| `SulphurAI/Sulphur-3` | `N/A` | 1516 | 888085 | [Link](https://huggingface.co/SulphurAI/Sulphur-3) |
+| `Lightricks/LTX-2.5` | `image-to-video` | 13964 | 3063511 | [Link](https://huggingface.co/Lightricks/LTX-2.5) |
