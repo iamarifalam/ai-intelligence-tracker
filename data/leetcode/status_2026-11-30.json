@@ -1,0 +1,8 @@
+{
+  "verified_at": "2026-11-30T12:59:11.782588+00:00",
+  "status": "all_passed",
+  "suites": [
+    "kadane",
+    "min_heap_k_way_merge"
+  ]
+}
