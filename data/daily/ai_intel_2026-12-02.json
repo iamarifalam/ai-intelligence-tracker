@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T04:00:24.365436+00:00",
+  "papers_count": 0,
+  "models_count": 5,
+  "papers": [],
+  "models": [
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "likes": 7171,
+      "downloads": 264829,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "likes": 931,
+      "downloads": 206,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "likes": 1156,
+      "downloads": 793413,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "id": "Amazon-FMR/Ergo",
+      "likes": 801,
+      "downloads": 41,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+      "id": "SulphurAI/Sulphur-3",
+      "likes": 1646,
+      "downloads": 1033077,
+      "pipeline_tag": "N/A",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3"
+    }
+  ]
+}
