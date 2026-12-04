@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-03)
+# Daily Research Summary (2026-12-04)
 
-Generated at: `2026-12-03 08:42:57 UTC`
+Generated at: `2026-12-04 19:36:38 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](http://arxiv.org/abs/2612.04361v1)
-- Authors: Qixin Xiao, Zhengjie Xu, Ye Li
-- Published: `2026-12-02T18:59:55Z`
-- Summary: Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that ...
+### 1. [Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)
+- Authors: Seokju Cho, Chan Hee Song, Abhishek Badki
+- Published: `2026-12-03T18:59:57Z`
+- Summary: AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motio...
 
-### 2. [Grounded Policy Learning for Computer Use Agents](http://arxiv.org/abs/2612.04357v1)
-- Authors: Hyunseo Yang, Byungwoo Jeon, Jinheon Baek
-- Published: `2026-12-02T18:59:45Z`
-- Summary: Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given ...
+### 2. [Linear? Representation? Hypothesis?](http://arxiv.org/abs/2612.06321v1)
+- Authors: Benjamin Heinzerling, Kentaro Inui
+- Published: `2026-12-03T18:59:56Z`
+- Summary: Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" and "representation" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seve...
 
-### 3. [FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks](http://arxiv.org/abs/2612.04353v1)
-- Authors: Hongbo Chen, Zihao Ren
-- Published: `2026-12-02T18:59:21Z`
-- Summary: The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we ...
+### 3. [Learning to Learn Experiential Knowledge](http://arxiv.org/abs/2612.06319v1)
+- Authors: Tong Chen, Teng Xiao, Mohan Cao
+- Published: `2026-12-03T18:59:55Z`
+- Summary: Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory...
 
-### 4. [Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts](http://arxiv.org/abs/2612.04348v1)
-- Authors: Adolfo Gonzalez, Victor Parada
-- Published: `2026-12-02T18:59:02Z`
-- Summary: Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to r...
+### 4. [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](http://arxiv.org/abs/2612.06318v1)
+- Authors: Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang
+- Published: `2026-12-03T18:59:52Z`
+- Summary: Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, ...
 
-### 5. [SpatialDarwin: Harness Evolution for Spatial Reasoning](http://arxiv.org/abs/2612.04338v1)
-- Authors: Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani
-- Published: `2026-12-02T18:55:16Z`
-- Summary: Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly...
+### 5. [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](http://arxiv.org/abs/2612.06312v1)
+- Authors: Jerry Xiong, Ying Shen, Ismini Lourentzou
+- Published: `2026-12-03T18:59:23Z`
+- Summary: Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-so...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `Amazon-FMR/Ergo` | `text-generation` | 1766 | 3035 | [Link](https://huggingface.co/Amazon-FMR/Ergo) |
-| `baidu/Unlimited-SVG` | `image-text-to-text` | 1427 | 5610 | [Link](https://huggingface.co/baidu/Unlimited-SVG) |
-| `thinkingmachines/Inkling-2-Mini` | `image-text-to-text` | 3938 | 286752 | [Link](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
-| `prism-ml/Ternary-Bonsai-2.5-27B-GGUF` | `text-generation` | 1089 | 881090 | [Link](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) |
-| `kandinskylab/Kandinsky-ImageSR-2.0` | `image-to-image` | 573 | 5452 | [Link](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 3923 | 12 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `Amazon-FMR/Ergo` | `text-generation` | 2208 | 10312 | [Link](https://huggingface.co/Amazon-FMR/Ergo) |
+| `baidu/Unlimited-SVG` | `image-text-to-text` | 1768 | 20060 | [Link](https://huggingface.co/baidu/Unlimited-SVG) |
+| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 1284 | 0 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
+| `thinkingmachines/Inkling-2-Mini` | `image-text-to-text` | 4130 | 300528 | [Link](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |

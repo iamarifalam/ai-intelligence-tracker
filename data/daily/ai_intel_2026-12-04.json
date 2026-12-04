@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T19:36:38.807974+00:00",
+  "papers_count": 5,
+  "models_count": 5,
+  "papers": [
+    {
+      "title": "Agentic Geometric Perception",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motio...",
+      "published": "2026-12-03T18:59:57Z",
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "authors": [
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki"
+      ]
+    },
+    {
+      "title": "Linear? Representation? Hypothesis?",
+      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seve...",
+      "published": "2026-12-03T18:59:56Z",
+      "url": "http://arxiv.org/abs/2612.06321v1",
+      "authors": [
+        "Benjamin Heinzerling",
+        "Kentaro Inui"
+      ]
+    },
+    {
+      "title": "Learning to Learn Experiential Knowledge",
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory...",
+      "published": "2026-12-03T18:59:55Z",
+      "url": "http://arxiv.org/abs/2612.06319v1",
+      "authors": [
+        "Tong Chen",
+        "Teng Xiao",
+        "Mohan Cao"
+      ]
+    },
+    {
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, ...",
+      "published": "2026-12-03T18:59:52Z",
+      "url": "http://arxiv.org/abs/2612.06318v1",
+      "authors": [
+        "Mian-Heng Shan",
+        "Cheng-De Fan",
+        "Cheng-Yu Yang"
+      ]
+    },
+    {
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-so...",
+      "published": "2026-12-03T18:59:23Z",
+      "url": "http://arxiv.org/abs/2612.06312v1",
+      "authors": [
+        "Jerry Xiong",
+        "Ying Shen",
+        "Ismini Lourentzou"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 3923,
+      "downloads": 12,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "Amazon-FMR/Ergo",
+      "likes": 2208,
+      "downloads": 10312,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "likes": 1768,
+      "downloads": 20060,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "likes": 1284,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "likes": 4130,
+      "downloads": 300528,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    }
+  ]
+}
