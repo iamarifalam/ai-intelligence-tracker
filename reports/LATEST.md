@@ -1,6 +1,6 @@
-# Daily Research Summary (2026-12-04)
+# Daily Research Summary (2026-12-05)
 
-Generated at: `2026-12-04 19:36:38 UTC`
+Generated at: `2026-12-05 22:09:38 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
@@ -33,8 +33,8 @@ Generated at: `2026-12-04 19:36:38 UTC`
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 3923 | 12 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `Amazon-FMR/Ergo` | `text-generation` | 2208 | 10312 | [Link](https://huggingface.co/Amazon-FMR/Ergo) |
-| `baidu/Unlimited-SVG` | `image-text-to-text` | 1768 | 20060 | [Link](https://huggingface.co/baidu/Unlimited-SVG) |
-| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 1284 | 0 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
-| `thinkingmachines/Inkling-2-Mini` | `image-text-to-text` | 4130 | 300528 | [Link](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 5132 | 63617 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `Amazon-FMR/Ergo` | `text-generation` | 2351 | 20274 | [Link](https://huggingface.co/Amazon-FMR/Ergo) |
+| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 1791 | 7423061 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
+| `baidu/Unlimited-SVG` | `image-text-to-text` | 1916 | 24016 | [Link](https://huggingface.co/baidu/Unlimited-SVG) |
+| `thinkingmachines/Inkling-2-Mini` | `image-text-to-text` | 3996 | 335645 | [Link](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
