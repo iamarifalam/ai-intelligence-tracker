@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-06)
+# Daily Research Summary (2026-12-07)
 
-Generated at: `2026-12-06 22:15:20 UTC`
+Generated at: `2026-12-07 12:44:33 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)
-- Authors: Seokju Cho, Chan Hee Song, Abhishek Badki
-- Published: `2026-12-03T18:59:57Z`
-- Summary: AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motio...
+### 1. [Predicting Final Model Behavior with Function Coordinates is Feasible](http://arxiv.org/abs/2612.07984v1)
+- Authors: George Stoica, Yashas Samaga, Ali Farhadi
+- Published: `2026-12-04T18:59:56Z`
+- Summary: Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave ...
 
-### 2. [Linear? Representation? Hypothesis?](http://arxiv.org/abs/2612.06321v1)
-- Authors: Benjamin Heinzerling, Kentaro Inui
-- Published: `2026-12-03T18:59:56Z`
-- Summary: Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" and "representation" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seve...
+### 2. [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](http://arxiv.org/abs/2612.07980v1)
+- Authors: Jaden Park, Yiqun Mei, Yong Jae Lee
+- Published: `2026-12-04T18:59:39Z`
+- Summary: Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted act...
 
-### 3. [Learning to Learn Experiential Knowledge](http://arxiv.org/abs/2612.06319v1)
-- Authors: Tong Chen, Teng Xiao, Mohan Cao
-- Published: `2026-12-03T18:59:55Z`
-- Summary: Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory...
+### 3. [Manifold-Weighted Neural Networks](http://arxiv.org/abs/2612.07950v1)
+- Authors: Junyu Ren, Lek-Heng Lim
+- Published: `2026-12-04T18:44:29Z`
+- Summary: We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of ...
 
-### 4. [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](http://arxiv.org/abs/2612.06318v1)
-- Authors: Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang
-- Published: `2026-12-03T18:59:52Z`
-- Summary: Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, ...
+### 4. [PANAME: An Open-Source Library for Evaluating the Privacy of AI Models](http://arxiv.org/abs/2612.07943v1)
+- Authors: Raphaël Couronné, Nicolas Berkouk, Benoît Marion
+- Published: `2026-12-04T18:41:24Z`
+- Summary: We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different framewor...
 
-### 5. [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](http://arxiv.org/abs/2612.06312v1)
-- Authors: Jerry Xiong, Ying Shen, Ismini Lourentzou
-- Published: `2026-12-03T18:59:23Z`
-- Summary: Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-so...
+### 5. [Denoising Predictive Coding: End-to-End Generative World Models](http://arxiv.org/abs/2612.07941v1)
+- Authors: Dongwon Kim, Yeho Gwon, Gawon Seo
+- Published: `2026-12-04T18:41:07Z`
+- Summary: World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learn...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 5791 | 102783 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `Amazon-FMR/Ergo` | `text-generation` | 2483 | 22534 | [Link](https://huggingface.co/Amazon-FMR/Ergo) |
-| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 2086 | 11246009 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
-| `baidu/Unlimited-SVG` | `image-text-to-text` | 2473 | 25432 | [Link](https://huggingface.co/baidu/Unlimited-SVG) |
-| `thinkingmachines/Inkling-2-Mini` | `image-text-to-text` | 4017 | 350195 | [Link](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 6150 | 102783 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `Amazon-FMR/Ergo` | `text-generation` | 2594 | 22534 | [Link](https://huggingface.co/Amazon-FMR/Ergo) |
+| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 2281 | 11246009 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
+| `baidu/Unlimited-SVG` | `image-text-to-text` | 2623 | 25432 | [Link](https://huggingface.co/baidu/Unlimited-SVG) |
+| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 1269 | 1876298 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
