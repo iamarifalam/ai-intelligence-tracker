@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T03:59:20.164567+00:00",
+  "papers_count": 5,
+  "models_count": 5,
+  "papers": [
+    {
+      "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
+      "summary": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose su...",
+      "published": "2026-12-05T23:14:17Z",
+      "url": "http://arxiv.org/abs/2612.09235v1",
+      "authors": [
+        "Muhammad Ibrahim",
+        "Atefeh Termehchi",
+        "Ekram Hossain"
+      ]
+    },
+    {
+      "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
+      "summary": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer fra...",
+      "published": "2026-12-05T23:12:39Z",
+      "url": "http://arxiv.org/abs/2612.09233v1",
+      "authors": [
+        "Pouya Shaeri",
+        "Yasaman Mohammadpour",
+        "Ariane Middel"
+      ]
+    },
+    {
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across...",
+      "published": "2026-12-05T22:58:43Z",
+      "url": "http://arxiv.org/abs/2612.09231v1",
+      "authors": [
+        "Jason Toskov",
+        "Oriol Barbany",
+        "Rishubh Singh"
+      ]
+    },
+    {
+      "title": "Imperio Argentina no es un nombre de PER. An analysis of spans in Spanish NER datasets",
+      "summary": "Named entity recognition (NER) systems are usually compared by a single F1 score on a fixed test set. That score says little about what the test set asks of a system: how many test spans were already seen in training, whether they carry consistent labels, and whether new spans re...",
+      "published": "2026-12-05T22:48:34Z",
+      "url": "http://arxiv.org/abs/2612.09226v1",
+      "authors": [
+        "Elena Alvarez-Mellado"
+      ]
+    },
+    {
+      "title": "An EHR foundation model for clinical decision-making in intensive care",
+      "summary": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to ...",
+      "published": "2026-12-05T22:37:43Z",
+      "url": "http://arxiv.org/abs/2612.09222v1",
+      "authors": [
+        "Xiao Yang",
+        "Xuejiao Zhao",
+        "Zhiqi Shen"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 6532,
+      "downloads": 133411,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "likes": 2504,
+      "downloads": 14430809,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "id": "Amazon-FMR/Ergo",
+      "likes": 2675,
+      "downloads": 27306,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "likes": 2741,
+      "downloads": 28491,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "likes": 1457,
+      "downloads": 3389710,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    }
+  ]
+}

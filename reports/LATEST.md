@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-07)
+# Daily Research Summary (2026-12-08)
 
-Generated at: `2026-12-07 12:44:33 UTC`
+Generated at: `2026-12-08 03:59:20 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [Predicting Final Model Behavior with Function Coordinates is Feasible](http://arxiv.org/abs/2612.07984v1)
-- Authors: George Stoica, Yashas Samaga, Ali Farhadi
-- Published: `2026-12-04T18:59:56Z`
-- Summary: Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave ...
+### 1. [Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus](http://arxiv.org/abs/2612.09235v1)
+- Authors: Muhammad Ibrahim, Atefeh Termehchi, Ekram Hossain
+- Published: `2026-12-05T23:14:17Z`
+- Summary: Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose su...
 
-### 2. [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](http://arxiv.org/abs/2612.07980v1)
-- Authors: Jaden Park, Yiqun Mei, Yong Jae Lee
-- Published: `2026-12-04T18:59:39Z`
-- Summary: Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted act...
+### 2. [ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse](http://arxiv.org/abs/2612.09233v1)
+- Authors: Pouya Shaeri, Yasaman Mohammadpour, Ariane Middel
+- Published: `2026-12-05T23:12:39Z`
+- Summary: Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer fra...
 
-### 3. [Manifold-Weighted Neural Networks](http://arxiv.org/abs/2612.07950v1)
-- Authors: Junyu Ren, Lek-Heng Lim
-- Published: `2026-12-04T18:44:29Z`
-- Summary: We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of ...
+### 3. [OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](http://arxiv.org/abs/2612.09231v1)
+- Authors: Jason Toskov, Oriol Barbany, Rishubh Singh
+- Published: `2026-12-05T22:58:43Z`
+- Summary: The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across...
 
-### 4. [PANAME: An Open-Source Library for Evaluating the Privacy of AI Models](http://arxiv.org/abs/2612.07943v1)
-- Authors: Raphaël Couronné, Nicolas Berkouk, Benoît Marion
-- Published: `2026-12-04T18:41:24Z`
-- Summary: We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different framewor...
+### 4. [Imperio Argentina no es un nombre de PER. An analysis of spans in Spanish NER datasets](http://arxiv.org/abs/2612.09226v1)
+- Authors: Elena Alvarez-Mellado
+- Published: `2026-12-05T22:48:34Z`
+- Summary: Named entity recognition (NER) systems are usually compared by a single F1 score on a fixed test set. That score says little about what the test set asks of a system: how many test spans were already seen in training, whether they carry consistent labels, and whether new spans re...
 
-### 5. [Denoising Predictive Coding: End-to-End Generative World Models](http://arxiv.org/abs/2612.07941v1)
-- Authors: Dongwon Kim, Yeho Gwon, Gawon Seo
-- Published: `2026-12-04T18:41:07Z`
-- Summary: World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learn...
+### 5. [An EHR foundation model for clinical decision-making in intensive care](http://arxiv.org/abs/2612.09222v1)
+- Authors: Xiao Yang, Xuejiao Zhao, Zhiqi Shen
+- Published: `2026-12-05T22:37:43Z`
+- Summary: Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to ...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 6150 | 102783 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `Amazon-FMR/Ergo` | `text-generation` | 2594 | 22534 | [Link](https://huggingface.co/Amazon-FMR/Ergo) |
-| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 2281 | 11246009 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
-| `baidu/Unlimited-SVG` | `image-text-to-text` | 2623 | 25432 | [Link](https://huggingface.co/baidu/Unlimited-SVG) |
-| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 1269 | 1876298 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 6532 | 133411 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 2504 | 14430809 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
+| `Amazon-FMR/Ergo` | `text-generation` | 2675 | 27306 | [Link](https://huggingface.co/Amazon-FMR/Ergo) |
+| `baidu/Unlimited-SVG` | `image-text-to-text` | 2741 | 28491 | [Link](https://huggingface.co/baidu/Unlimited-SVG) |
+| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 1457 | 3389710 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
