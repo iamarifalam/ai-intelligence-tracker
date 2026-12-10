@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T08:04:10.309582+00:00",
+  "papers_count": 5,
+  "models_count": 5,
+  "papers": [
+    {
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trai...",
+      "published": "2026-12-09T18:59:52Z",
+      "url": "http://arxiv.org/abs/2612.15491v1",
+      "authors": [
+        "Yunjae Won",
+        "Hyeonbin Hwang",
+        "Minjoon Seo"
+      ]
+    },
+    {
+      "title": "On the science of autonomous research and discovery I",
+      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, ...",
+      "published": "2026-12-09T18:59:03Z",
+      "url": "http://arxiv.org/abs/2612.15488v1",
+      "authors": [
+        "Tianze Jiang",
+        "Dayal Singh Kalra",
+        "Dhruva Karkada"
+      ]
+    },
+    {
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with...",
+      "published": "2026-12-09T18:58:34Z",
+      "url": "http://arxiv.org/abs/2612.15487v1",
+      "authors": [
+        "Congrong Xu",
+        "Siyuan Bian",
+        "Jun Gao"
+      ]
+    },
+    {
+      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a...",
+      "published": "2026-12-09T18:54:52Z",
+      "url": "http://arxiv.org/abs/2612.15475v1",
+      "authors": [
+        "Nidhal Jegham",
+        "Chan Young Koh",
+        "Boris Gamazaychikov"
+      ]
+    },
+    {
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought ...",
+      "published": "2026-12-09T18:51:44Z",
+      "url": "http://arxiv.org/abs/2612.15470v1",
+      "authors": [
+        "Xvyuan Liu",
+        "Honglin Zhang",
+        "Zhiheng Zheng"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 7633,
+      "downloads": 185717,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "likes": 3080,
+      "downloads": 19657794,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "likes": 2164,
+      "downloads": 5282855,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "likes": 1344,
+      "downloads": 1597387,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "likes": 3014,
+      "downloads": 33180,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    }
+  ]
+}

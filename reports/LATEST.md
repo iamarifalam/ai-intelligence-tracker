@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-09)
+# Daily Research Summary (2026-12-10)
 
-Generated at: `2026-12-09 15:58:28 UTC`
+Generated at: `2026-12-10 08:04:10 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](http://arxiv.org/abs/2612.13684v1)
-- Authors: Jiaqi Li, Yutong Bian, Yanglin Zhang
-- Published: `2026-12-08T18:56:50Z`
-- Summary: We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direc...
+### 1. [Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](http://arxiv.org/abs/2612.15491v1)
+- Authors: Yunjae Won, Hyeonbin Hwang, Minjoon Seo
+- Published: `2026-12-09T18:59:52Z`
+- Summary: Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trai...
 
-### 2. [Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](http://arxiv.org/abs/2612.13678v1)
-- Authors: Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra
-- Published: `2026-12-08T18:55:21Z`
-- Summary: Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects...
+### 2. [On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1)
+- Authors: Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada
+- Published: `2026-12-09T18:59:03Z`
+- Summary: We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, ...
 
-### 3. [OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](http://arxiv.org/abs/2612.13675v1)
-- Authors: Yaoyin Zhang, Chongjun Tu, Zhibo Wang
-- Published: `2026-12-08T18:54:25Z`
-- Summary: As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent...
+### 3. [AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim](http://arxiv.org/abs/2612.15487v1)
+- Authors: Congrong Xu, Siyuan Bian, Jun Gao
+- Published: `2026-12-09T18:58:34Z`
+- Summary: Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with...
 
-### 4. [Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](http://arxiv.org/abs/2612.13673v1)
-- Authors: Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
-- Published: `2026-12-08T18:53:15Z`
-- Summary: AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large langua...
+### 4. [CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](http://arxiv.org/abs/2612.15475v1)
+- Authors: Nidhal Jegham, Chan Young Koh, Boris Gamazaychikov
+- Published: `2026-12-09T18:54:52Z`
+- Summary: As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a...
 
-### 5. [Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](http://arxiv.org/abs/2612.13667v1)
-- Authors: Mina Mikhael
-- Published: `2026-12-08T18:46:57Z`
-- Summary: Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause...
+### 5. [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](http://arxiv.org/abs/2612.15470v1)
+- Authors: Xvyuan Liu, Honglin Zhang, Zhiheng Zheng
+- Published: `2026-12-09T18:51:44Z`
+- Summary: Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought ...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 7333 | 185717 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 2877 | 19657794 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
-| `Amazon-FMR/Ergo` | `text-generation` | 2821 | 35188 | [Link](https://huggingface.co/Amazon-FMR/Ergo) |
-| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 1941 | 5282855 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
-| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 1188 | 1597387 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 7633 | 185717 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 3080 | 19657794 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
+| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 2164 | 5282855 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
+| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 1344 | 1597387 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
+| `baidu/Unlimited-SVG` | `image-text-to-text` | 3014 | 33180 | [Link](https://huggingface.co/baidu/Unlimited-SVG) |
