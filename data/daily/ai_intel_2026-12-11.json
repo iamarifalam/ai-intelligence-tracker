@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T04:10:47.486188+00:00",
+  "papers_count": 5,
+  "models_count": 5,
+  "papers": [
+    {
+      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+      "summary": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of those choices or the accountability of the insti...",
+      "published": "2026-12-10T18:54:48Z",
+      "url": "http://arxiv.org/abs/2612.17306v1",
+      "authors": [
+        "Augusto Camargo"
+      ]
+    },
+    {
+      "title": "Random Splits Overstate Knowledge Tracing",
+      "summary": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that ha...",
+      "published": "2026-12-10T18:53:47Z",
+      "url": "http://arxiv.org/abs/2612.17303v1",
+      "authors": [
+        "Haiwei Yu"
+      ]
+    },
+    {
+      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent...",
+      "published": "2026-12-10T18:47:10Z",
+      "url": "http://arxiv.org/abs/2612.17287v1",
+      "authors": [
+        "Masao Someki",
+        "Samuele Cornell",
+        "Kuang-Da Wang"
+      ]
+    },
+    {
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+      "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the abi...",
+      "published": "2026-12-10T18:46:30Z",
+      "url": "http://arxiv.org/abs/2612.17285v1",
+      "authors": [
+        "Qianqi Yan",
+        "Jinru Han",
+        "Kaizhi Zheng"
+      ]
+    },
+    {
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shor...",
+      "published": "2026-12-10T18:46:25Z",
+      "url": "http://arxiv.org/abs/2612.17284v1",
+      "authors": [
+        "Jessica Bader",
+        "Mateusz Pach",
+        "Serge Belongie"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 8074,
+      "downloads": 214555,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "likes": 3243,
+      "downloads": 22053345,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "likes": 2580,
+      "downloads": 6120465,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "likes": 1450,
+      "downloads": 2238683,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "likes": 3098,
+      "downloads": 35075,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    }
+  ]
+}
