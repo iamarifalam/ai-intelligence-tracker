@@ -1,100 +1,100 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T02:20:43.660196+00:00",
+  "generated_at": "2026-12-14T18:36:44.367961+00:00",
   "papers_count": 5,
   "models_count": 5,
   "papers": [
     {
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after wh...",
-      "published": "2026-12-10T18:59:59Z",
-      "url": "http://arxiv.org/abs/2612.17347v1",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit bo...",
+      "published": "2026-12-11T18:59:57Z",
+      "url": "http://arxiv.org/abs/2612.19037v1",
       "authors": [
-        "Kartik Narayan",
-        "Tian Cao",
-        "Zhen Yang"
+        "Qinpei Luo",
+        "Ruichun Ma",
+        "Xinyu Zhang"
       ]
     },
     {
-      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate w...",
-      "published": "2026-12-10T18:59:55Z",
-      "url": "http://arxiv.org/abs/2612.17344v1",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overh...",
+      "published": "2026-12-11T18:59:41Z",
+      "url": "http://arxiv.org/abs/2612.19034v1",
       "authors": [
-        "Md Haider Zama",
-        "David Romero",
-        "Salman Khan"
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic"
       ]
     },
     {
-      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Mac...",
-      "published": "2026-12-10T18:59:51Z",
-      "url": "http://arxiv.org/abs/2612.17340v1",
+      "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+      "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and...",
+      "published": "2026-12-11T18:59:07Z",
+      "url": "http://arxiv.org/abs/2612.19031v1",
       "authors": [
-        "Alejandro J. Garza",
-        "Duccio Malinverni",
-        "Nidhin Thomas"
+        "Yining Yuan",
+        "Weiru Liu",
+        "Nirav Ajmeri"
       ]
     },
     {
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction...",
-      "published": "2026-12-10T18:59:33Z",
-      "url": "http://arxiv.org/abs/2612.17336v1",
+      "title": "EigenMark : Robust and Undetectable Image Watermarking",
+      "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking...",
+      "published": "2026-12-11T18:59:06Z",
+      "url": "http://arxiv.org/abs/2612.19030v1",
       "authors": [
-        "Cheng-De Fan",
-        "Mian-Heng Shan",
-        "Ming-Lun Lee"
+        "Syamantak Kumar",
+        "Brian Jiang",
+        "Noah Golowich"
       ]
     },
     {
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access....",
-      "published": "2026-12-10T18:59:30Z",
-      "url": "http://arxiv.org/abs/2612.17333v1",
+      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex ...",
+      "published": "2026-12-11T18:59:04Z",
+      "url": "http://arxiv.org/abs/2612.19029v1",
       "authors": [
-        "Jiacheng Zhu",
-        "Yuxiang Wei",
-        "Fred Zhang"
+        "Daniel Sanchez",
+        "Tolga Birdal",
+        "Stefanos Zafeiriou"
       ]
     }
   ],
   "models": [
     {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 9309,
-      "downloads": 290818,
+      "likes": 9510,
+      "downloads": 313071,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "likes": 2093,
-      "downloads": 4099129,
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "likes": 1600,
+      "downloads": 0,
       "pipeline_tag": "image-text-to-text",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "likes": 3768,
-      "downloads": 28462711,
+      "likes": 3829,
+      "downloads": 30442817,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "likes": 3470,
-      "downloads": 10046735,
+      "likes": 3559,
+      "downloads": 11152849,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
-      "id": "ideogram-ai/Ideogram-4.6-dev",
-      "likes": 1013,
-      "downloads": 6432,
-      "pipeline_tag": "image-to-image",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "likes": 2135,
+      "downloads": 4500767,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     }
   ]
 }
