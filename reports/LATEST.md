@@ -1,6 +1,6 @@
-# Daily Research Summary (2026-12-12)
+# Daily Research Summary (2026-12-14)
 
-Generated at: `2026-12-12 17:46:09 UTC`
+Generated at: `2026-12-14 02:20:43 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
@@ -33,8 +33,8 @@ Generated at: `2026-12-12 17:46:09 UTC`
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 8825 | 269386 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 1898 | 3618347 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
-| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 3546 | 26277564 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
-| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 3216 | 8804525 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
-| `ideogram-ai/Ideogram-4.6-dev` | `image-to-image` | 885 | 5285 | [Link](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 9309 | 290818 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 2093 | 4099129 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
+| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 3768 | 28462711 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
+| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 3470 | 10046735 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
+| `ideogram-ai/Ideogram-4.6-dev` | `image-to-image` | 1013 | 6432 | [Link](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
