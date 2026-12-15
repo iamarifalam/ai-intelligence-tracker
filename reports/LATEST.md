@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-14)
+# Daily Research Summary (2026-12-15)
 
-Generated at: `2026-12-14 18:36:44 UTC`
+Generated at: `2026-12-15 14:33:43 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](http://arxiv.org/abs/2612.19037v1)
-- Authors: Qinpei Luo, Ruichun Ma, Xinyu Zhang
-- Published: `2026-12-11T18:59:57Z`
-- Summary: Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit bo...
+### 1. [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](http://arxiv.org/abs/2612.22962v1)
+- Authors: Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu
+- Published: `2026-12-14T18:59:51Z`
+- Summary: General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate...
 
-### 2. [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](http://arxiv.org/abs/2612.19034v1)
-- Authors: Sara Pieri, Paul Pacaud, Josef Sivic
-- Published: `2026-12-11T18:59:41Z`
-- Summary: Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overh...
+### 2. [Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis](http://arxiv.org/abs/2612.22960v1)
+- Authors: Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam
+- Published: `2026-12-14T18:59:41Z`
+- Summary: Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformati...
 
-### 3. [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](http://arxiv.org/abs/2612.19031v1)
-- Authors: Yining Yuan, Weiru Liu, Nirav Ajmeri
-- Published: `2026-12-11T18:59:07Z`
-- Summary: Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and...
+### 3. [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](http://arxiv.org/abs/2612.22959v1)
+- Authors: Wenrui Bao, Anh Dao, Chetan Choudhary
+- Published: `2026-12-14T18:59:36Z`
+- Summary: Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end ...
 
-### 4. [EigenMark : Robust and Undetectable Image Watermarking](http://arxiv.org/abs/2612.19030v1)
-- Authors: Syamantak Kumar, Brian Jiang, Noah Golowich
-- Published: `2026-12-11T18:59:06Z`
-- Summary: We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking...
+### 4. [Provenance Tracing for World Models: Was This Agent Trained in My World Model?](http://arxiv.org/abs/2612.22953v1)
+- Authors: Bihe Zhao, Xun Wang, Franziska Boenisch
+- Published: `2026-12-14T18:59:16Z`
+- Summary: World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We pro...
 
-### 5. [Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](http://arxiv.org/abs/2612.19029v1)
-- Authors: Daniel Sanchez, Tolga Birdal, Stefanos Zafeiriou
-- Published: `2026-12-11T18:59:04Z`
-- Summary: Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex ...
+### 5. [Silent Completion: What Language Models Do with Unstated Physical Premises](http://arxiv.org/abs/2612.22952v1)
+- Authors: Arkan Kautsar, Shibo Jin
+- Published: `2026-12-14T18:59:13Z`
+- Summary: Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 9510 | 313071 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 1600 | 0 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| `unsloth/Qwen4-35B-A3B-GGUF` | `image-text-to-text` | 3829 | 30442817 | [Link](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
-| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 3559 | 11152849 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
-| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 2135 | 4500767 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 2619 | 22018 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 9807 | 331870 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 3750 | 12116254 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
+| `ideogram-ai/Ideogram-4.6-dev` | `image-to-image` | 1162 | 7989 | [Link](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
+| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 2226 | 4766974 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
