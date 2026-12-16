@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-15)
+# Daily Research Summary (2026-12-16)
 
-Generated at: `2026-12-15 14:33:43 UTC`
+Generated at: `2026-12-16 20:09:26 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](http://arxiv.org/abs/2612.22962v1)
-- Authors: Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu
-- Published: `2026-12-14T18:59:51Z`
-- Summary: General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate...
+### 1. [ReSight: Agentic Tracking for Referring Video Object Segmentation](http://arxiv.org/abs/2612.25148v1)
+- Authors: Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh
+- Published: `2026-12-15T18:59:39Z`
+- Summary: Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist acros...
 
-### 2. [Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis](http://arxiv.org/abs/2612.22960v1)
-- Authors: Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam
-- Published: `2026-12-14T18:59:41Z`
-- Summary: Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformati...
+### 2. [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](http://arxiv.org/abs/2612.25144v1)
+- Authors: Yuze Cai, Zehao Wen, Justin Ely
+- Published: `2026-12-15T18:59:02Z`
+- Summary: Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force rea...
 
-### 3. [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](http://arxiv.org/abs/2612.22959v1)
-- Authors: Wenrui Bao, Anh Dao, Chetan Choudhary
-- Published: `2026-12-14T18:59:36Z`
-- Summary: Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end ...
+### 3. [SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards](http://arxiv.org/abs/2612.25141v1)
+- Authors: Viet Nguyen, Chi Tran, Anh Nguyen
+- Published: `2026-12-15T18:58:43Z`
+- Summary: Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety ...
 
-### 4. [Provenance Tracing for World Models: Was This Agent Trained in My World Model?](http://arxiv.org/abs/2612.22953v1)
-- Authors: Bihe Zhao, Xun Wang, Franziska Boenisch
-- Published: `2026-12-14T18:59:16Z`
-- Summary: World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We pro...
+### 4. [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](http://arxiv.org/abs/2612.25139v1)
+- Authors: Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo
+- Published: `2026-12-15T18:58:23Z`
+- Summary: Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several...
 
-### 5. [Silent Completion: What Language Models Do with Unstated Physical Premises](http://arxiv.org/abs/2612.22952v1)
-- Authors: Arkan Kautsar, Shibo Jin
-- Published: `2026-12-14T18:59:13Z`
-- Summary: Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four...
+### 5. [The Case for Machine Cognition](http://arxiv.org/abs/2612.25135v1)
+- Authors: Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz
+- Published: `2026-12-15T18:57:25Z`
+- Summary: Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and ph...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 2619 | 22018 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 9807 | 331870 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 3750 | 12116254 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
-| `ideogram-ai/Ideogram-4.6-dev` | `image-to-image` | 1162 | 7989 | [Link](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
-| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 2226 | 4766974 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 3189 | 44508 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 10118 | 355962 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 3983 | 13017502 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
+| `ideogram-ai/Ideogram-4.6-dev` | `image-to-image` | 1279 | 8624 | [Link](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
+| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 2336 | 5044120 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |

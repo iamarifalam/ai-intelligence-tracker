@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T20:09:26.012466+00:00",
+  "papers_count": 5,
+  "models_count": 5,
+  "papers": [
+    {
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist acros...",
+      "published": "2026-12-15T18:59:39Z",
+      "url": "http://arxiv.org/abs/2612.25148v1",
+      "authors": [
+        "Ardalan Aryashad",
+        "Parsa Razmara",
+        "Tina Khezresmaeilzadeh"
+      ]
+    },
+    {
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force rea...",
+      "published": "2026-12-15T18:59:02Z",
+      "url": "http://arxiv.org/abs/2612.25144v1",
+      "authors": [
+        "Yuze Cai",
+        "Zehao Wen",
+        "Justin Ely"
+      ]
+    },
+    {
+      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+      "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety ...",
+      "published": "2026-12-15T18:58:43Z",
+      "url": "http://arxiv.org/abs/2612.25141v1",
+      "authors": [
+        "Viet Nguyen",
+        "Chi Tran",
+        "Anh Nguyen"
+      ]
+    },
+    {
+      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several...",
+      "published": "2026-12-15T18:58:23Z",
+      "url": "http://arxiv.org/abs/2612.25139v1",
+      "authors": [
+        "Walter Simoncini",
+        "Dheeraj Varghese",
+        "Pedro M. P. Curvo"
+      ]
+    },
+    {
+      "title": "The Case for Machine Cognition",
+      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and ph...",
+      "published": "2026-12-15T18:57:25Z",
+      "url": "http://arxiv.org/abs/2612.25135v1",
+      "authors": [
+        "Adrian de Wynter",
+        "Mervat Abassy",
+        "Dominika Agnieszka D\u0142ugosz"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "likes": 3189,
+      "downloads": 44508,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 10118,
+      "downloads": 355962,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "likes": 3983,
+      "downloads": 13017502,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "likes": 1279,
+      "downloads": 8624,
+      "pipeline_tag": "image-to-image",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "likes": 2336,
+      "downloads": 5044120,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    }
+  ]
+}
