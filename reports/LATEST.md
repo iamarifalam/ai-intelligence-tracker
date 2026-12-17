@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-16)
+# Daily Research Summary (2026-12-17)
 
-Generated at: `2026-12-16 20:09:26 UTC`
+Generated at: `2026-12-17 09:18:44 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [ReSight: Agentic Tracking for Referring Video Object Segmentation](http://arxiv.org/abs/2612.25148v1)
-- Authors: Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh
-- Published: `2026-12-15T18:59:39Z`
-- Summary: Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist acros...
+### 1. [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](http://arxiv.org/abs/2612.27231v1)
+- Authors: Shilong Zhang, Shoufa Chen, Yatai Ji
+- Published: `2026-12-16T18:59:56Z`
+- Summary: The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue...
 
-### 2. [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](http://arxiv.org/abs/2612.25144v1)
-- Authors: Yuze Cai, Zehao Wen, Justin Ely
-- Published: `2026-12-15T18:59:02Z`
-- Summary: Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force rea...
+### 2. [Sampling a Language Model by Perturbing Its Weights](http://arxiv.org/abs/2612.27227v1)
+- Authors: Akshat Gupta, Alexander Lu, Janice May Lin
+- Published: `2026-12-16T18:59:34Z`
+- Summary: Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a ...
 
-### 3. [SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards](http://arxiv.org/abs/2612.25141v1)
-- Authors: Viet Nguyen, Chi Tran, Anh Nguyen
-- Published: `2026-12-15T18:58:43Z`
-- Summary: Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety ...
+### 3. [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](http://arxiv.org/abs/2612.27226v1)
+- Authors: Tingyi Yang, Yinghua Zhou, Hao Gu
+- Published: `2026-12-16T18:59:31Z`
+- Summary: Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insuff...
 
-### 4. [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](http://arxiv.org/abs/2612.25139v1)
-- Authors: Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo
-- Published: `2026-12-15T18:58:23Z`
-- Summary: Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several...
+### 4. [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](http://arxiv.org/abs/2612.27220v1)
+- Authors: Or Tal, Yossi Adi
+- Published: `2026-12-16T18:59:00Z`
+- Summary: In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals a...
 
-### 5. [The Case for Machine Cognition](http://arxiv.org/abs/2612.25135v1)
-- Authors: Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz
-- Published: `2026-12-15T18:57:25Z`
-- Summary: Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and ph...
+### 5. [Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](http://arxiv.org/abs/2612.27215v1)
+- Authors: Chao Liu, Ying Shen, Shaowei Liu
+- Published: `2026-12-16T18:58:10Z`
+- Summary: Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time ...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 3189 | 44508 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 10118 | 355962 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 3983 | 13017502 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
-| `ideogram-ai/Ideogram-4.6-dev` | `image-to-image` | 1279 | 8624 | [Link](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
-| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 2336 | 5044120 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 3389 | 44508 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 10251 | 355962 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 4090 | 13017502 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
+| `ACE-Music/ACE-Music-V1-Flash` | `text-to-audio` | 1020 | 7849 | [Link](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
+| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 2395 | 5044120 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
