@@ -1,6 +1,6 @@
 # Daily Research Summary (2026-12-18)
 
-Generated at: `2026-12-18 09:11:49 UTC`
+Generated at: `2026-12-18 16:37:40 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
@@ -33,8 +33,8 @@ Generated at: `2026-12-18 09:11:49 UTC`
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 3696 | 66827 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 10514 | 378565 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `N/A` | 1087 | 0 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| `ACE-Music/ACE-Music-V1-Flash` | `text-to-audio` | 1113 | 9008 | [Link](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
-| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 2481 | 5480647 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 3727 | 90338 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 10489 | 403520 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 1308 | 6081 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| `ACE-Music/ACE-Music-V1-Flash` | `text-to-audio` | 1103 | 9944 | [Link](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
+| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 4204 | 14535156 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |

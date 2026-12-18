@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:11:49.339922+00:00",
+  "generated_at": "2026-12-18T16:37:40.186114+00:00",
   "papers_count": 5,
   "models_count": 5,
   "papers": [
@@ -61,38 +61,38 @@
   "models": [
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "likes": 3696,
-      "downloads": 66827,
+      "likes": 3727,
+      "downloads": 90338,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 10514,
-      "downloads": 378565,
+      "likes": 10489,
+      "downloads": 403520,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "likes": 1087,
-      "downloads": 0,
-      "pipeline_tag": "N/A",
+      "likes": 1308,
+      "downloads": 6081,
+      "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
-      "likes": 1113,
-      "downloads": 9008,
+      "likes": 1103,
+      "downloads": 9944,
       "pipeline_tag": "text-to-audio",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
     },
     {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "likes": 2481,
-      "downloads": 5480647,
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "likes": 4204,
+      "downloads": 14535156,
       "pipeline_tag": "image-text-to-text",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     }
   ]
 }
