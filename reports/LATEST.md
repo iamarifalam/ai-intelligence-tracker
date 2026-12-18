@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-17)
+# Daily Research Summary (2026-12-18)
 
-Generated at: `2026-12-17 22:40:22 UTC`
+Generated at: `2026-12-18 09:11:49 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](http://arxiv.org/abs/2612.27231v1)
-- Authors: Shilong Zhang, Shoufa Chen, Yatai Ji
-- Published: `2026-12-16T18:59:56Z`
-- Summary: The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue...
+### 1. [On Post-Hoc Dimensionality Reduction of Text Embeddings](http://arxiv.org/abs/2612.29450v1)
+- Authors: Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber
+- Published: `2026-12-17T18:59:59Z`
+- Summary: Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In th...
 
-### 2. [Sampling a Language Model by Perturbing Its Weights](http://arxiv.org/abs/2612.27227v1)
-- Authors: Akshat Gupta, Alexander Lu, Janice May Lin
-- Published: `2026-12-16T18:59:34Z`
-- Summary: Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a ...
+### 2. [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1)
+- Authors: Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer
+- Published: `2026-12-17T18:59:58Z`
+- Summary: Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of...
 
-### 3. [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](http://arxiv.org/abs/2612.27226v1)
-- Authors: Tingyi Yang, Yinghua Zhou, Hao Gu
-- Published: `2026-12-16T18:59:31Z`
-- Summary: Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insuff...
+### 3. [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](http://arxiv.org/abs/2612.29444v1)
+- Authors: Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker
+- Published: `2026-12-17T18:59:57Z`
+- Summary: Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defec...
 
-### 4. [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](http://arxiv.org/abs/2612.27220v1)
-- Authors: Or Tal, Yossi Adi
-- Published: `2026-12-16T18:59:00Z`
-- Summary: In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals a...
+### 4. [Joint Discrete Diffusion](http://arxiv.org/abs/2612.29437v1)
+- Authors: Andreas Bjerregaard, Ole Winther
+- Published: `2026-12-17T18:59:35Z`
+- Summary: Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffu...
 
-### 5. [Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](http://arxiv.org/abs/2612.27215v1)
-- Authors: Chao Liu, Ying Shen, Shaowei Liu
-- Published: `2026-12-16T18:58:10Z`
-- Summary: Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time ...
+### 5. [Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes](http://arxiv.org/abs/2612.29435v1)
+- Authors: Zehao Chen, Guojun Liu
+- Published: `2026-12-17T18:59:19Z`
+- Summary: Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch suppo...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 3568 | 66827 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 10403 | 378565 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `ACE-Music/ACE-Music-V1-Flash` | `text-to-audio` | 1075 | 9008 | [Link](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
-| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `image-text-to-text` | 4194 | 13846172 | [Link](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
-| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 2449 | 5480647 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 3696 | 66827 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 10514 | 378565 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `N/A` | 1087 | 0 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| `ACE-Music/ACE-Music-V1-Flash` | `text-to-audio` | 1113 | 9008 | [Link](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
+| `ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF` | `image-text-to-text` | 2481 | 5480647 | [Link](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
