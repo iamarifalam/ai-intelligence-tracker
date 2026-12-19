@@ -1,6 +1,6 @@
 # Daily Research Summary (2026-12-19)
 
-Generated at: `2026-12-19 15:41:23 UTC`
+Generated at: `2026-12-19 21:53:55 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
@@ -33,8 +33,8 @@ Generated at: `2026-12-19 15:41:23 UTC`
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 3972 | 110420 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 1635 | 15516 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 10677 | 423983 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `ACE-Music/ACE-Music-V1-Flash` | `text-to-audio` | 1183 | 10868 | [Link](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
-| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 607 | 4645 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 4045 | 110420 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 1720 | 15516 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 10714 | 423983 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 743 | 4645 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| `ACE-Music/ACE-Music-V1-Flash` | `text-to-audio` | 1203 | 10868 | [Link](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
