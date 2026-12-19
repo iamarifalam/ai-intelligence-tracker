@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T08:55:00.720663+00:00",
+  "papers_count": 5,
+  "models_count": 5,
+  "papers": [
+    {
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In th...",
+      "published": "2026-12-17T18:59:59Z",
+      "url": "http://arxiv.org/abs/2612.29450v1",
+      "authors": [
+        "Konstantinos Kalyfommatos",
+        "Andrianos Michail",
+        "Marius Huber"
+      ]
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of...",
+      "published": "2026-12-17T18:59:58Z",
+      "url": "http://arxiv.org/abs/2612.29447v1",
+      "authors": [
+        "Shravan Venkatraman",
+        "Abdelrahman Shaker",
+        "Rao Muhammad Anwer"
+      ]
+    },
+    {
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defec...",
+      "published": "2026-12-17T18:59:57Z",
+      "url": "http://arxiv.org/abs/2612.29444v1",
+      "authors": [
+        "Umair Nawaz",
+        "Ufaq Khan",
+        "Abdelrahman M. Shaker"
+      ]
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffu...",
+      "published": "2026-12-17T18:59:35Z",
+      "url": "http://arxiv.org/abs/2612.29437v1",
+      "authors": [
+        "Andreas Bjerregaard",
+        "Ole Winther"
+      ]
+    },
+    {
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch suppo...",
+      "published": "2026-12-17T18:59:19Z",
+      "url": "http://arxiv.org/abs/2612.29435v1",
+      "authors": [
+        "Zehao Chen",
+        "Guojun Liu"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "likes": 3902,
+      "downloads": 90338,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "likes": 1547,
+      "downloads": 6081,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 10634,
+      "downloads": 403520,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "likes": 1168,
+      "downloads": 9944,
+      "pipeline_tag": "text-to-audio",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "likes": 4347,
+      "downloads": 36286946,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    }
+  ]
+}
