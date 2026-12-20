@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T15:57:22.367264+00:00",
+  "generated_at": "2026-12-20T22:08:35.667176+00:00",
   "papers_count": 5,
   "models_count": 5,
   "papers": [
@@ -61,35 +61,35 @@
   "models": [
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "likes": 4224,
+      "likes": 4277,
       "downloads": 121760,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "likes": 1885,
+      "likes": 1961,
       "downloads": 20465,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 10855,
+      "likes": 10905,
       "downloads": 439362,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
-      "likes": 960,
+      "likes": 1035,
       "downloads": 14907,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
       "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "likes": 697,
+      "likes": 723,
       "downloads": 5548,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
