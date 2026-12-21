@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:08:24.621109+00:00",
+  "papers_count": 5,
+  "models_count": 5,
+  "papers": [
+    {
+      "title": "CaRP: Confidence and Reliability in Parsing",
+      "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which pred...",
+      "published": "2026-12-18T18:59:47Z",
+      "url": "http://arxiv.org/abs/2612.31361v1",
+      "authors": [
+        "Morgan Fung",
+        "Mohammed Wazir Adain",
+        "Ritvik Pandey"
+      ]
+    },
+    {
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We...",
+      "published": "2026-12-18T18:59:31Z",
+      "url": "http://arxiv.org/abs/2612.31360v1",
+      "authors": [
+        "Kiet A. Nguyen",
+        "Aneesh Vartakavi",
+        "Serdar Cellat"
+      ]
+    },
+    {
+      "title": "Optimal Sequential Calibration",
+      "summary": "We exactly characterize the minimax exponent $\u03b3^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against...",
+      "published": "2026-12-18T18:58:13Z",
+      "url": "http://arxiv.org/abs/2612.31356v1",
+      "authors": [
+        "Georgy Noarov"
+      ]
+    },
+    {
+      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+      "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated...",
+      "published": "2026-12-18T18:54:15Z",
+      "url": "http://arxiv.org/abs/2612.31348v1",
+      "authors": [
+        "Jason Z. Kim",
+        "Nicolas Perrin-Gilbert",
+        "Erkan Narmanli"
+      ]
+    },
+    {
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper h...",
+      "published": "2026-12-18T18:53:37Z",
+      "url": "http://arxiv.org/abs/2612.31345v1",
+      "authors": [
+        "Rui Li",
+        "Zexin He",
+        "Chengkai Jin"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "likes": 4400,
+      "downloads": 121760,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "likes": 2066,
+      "downloads": 20465,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "likes": 1177,
+      "downloads": 14907,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 10986,
+      "downloads": 439362,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "likes": 768,
+      "downloads": 5548,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+    }
+  ]
+}
