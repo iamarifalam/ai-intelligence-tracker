@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-21)
+# Daily Research Summary (2026-12-22)
 
-Generated at: `2026-12-21 20:04:03 UTC`
+Generated at: `2026-12-22 09:52:20 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [CaRP: Confidence and Reliability in Parsing](http://arxiv.org/abs/2612.31361v1)
-- Authors: Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey
-- Published: `2026-12-18T18:59:47Z`
-- Summary: Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which pred...
+### 1. [Atlas: Persistent Spatial Memory for Map-Grounded World Generation](http://arxiv.org/abs/2612.35528v1)
+- Authors: Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan
+- Published: `2026-12-21T18:59:59Z`
+- Summary: Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observe...
 
-### 2. [WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion](http://arxiv.org/abs/2612.31360v1)
-- Authors: Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat
-- Published: `2026-12-18T18:59:31Z`
-- Summary: Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We...
+### 2. [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](http://arxiv.org/abs/2612.35527v1)
+- Authors: Bin Xiao, Yuanhao Guo, Li Yuan
+- Published: `2026-12-21T18:59:57Z`
+- Summary: Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We ...
 
-### 3. [Optimal Sequential Calibration](http://arxiv.org/abs/2612.31356v1)
-- Authors: Georgy Noarov
-- Published: `2026-12-18T18:58:13Z`
-- Summary: We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against...
+### 3. [OmegaLoop: Towards Scalable Deep Looping in Language Models](http://arxiv.org/abs/2612.35519v1)
+- Authors: Jingbo Zhou, Huan Ma, Xinjiang Lu
+- Published: `2026-12-21T18:59:27Z`
+- Summary: Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Contro...
 
-### 4. [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](http://arxiv.org/abs/2612.31348v1)
-- Authors: Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli
-- Published: `2026-12-18T18:54:15Z`
-- Summary: Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated...
+### 4. [Signals and Limits of Black-Box Text Watermark Detection](http://arxiv.org/abs/2612.35509v1)
+- Authors: Haonan Huang
+- Published: `2026-12-21T18:58:36Z`
+- Summary: Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box te...
 
-### 5. [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](http://arxiv.org/abs/2612.31345v1)
-- Authors: Rui Li, Zexin He, Chengkai Jin
-- Published: `2026-12-18T18:53:37Z`
-- Summary: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper h...
+### 5. [Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs](http://arxiv.org/abs/2612.35501v1)
+- Authors: Homaira Huda Shomee, Dong Cao, Sourav Medya
+- Published: `2026-12-21T18:56:08Z`
+- Summary: Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether ...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 4491 | 134345 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 2161 | 24547 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 1272 | 24309 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 11052 | 455790 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `mistralai/NemoChonk-Flash-422B-A24B-Preview` | `image-text-to-text` | 786 | 6537 | [Link](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) |
+| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 2279 | 24547 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 4598 | 134345 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 1379 | 24309 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 11164 | 455790 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `mistralai/NemoChonk-Flash-422B-A24B-Preview` | `image-text-to-text` | 831 | 6537 | [Link](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) |
