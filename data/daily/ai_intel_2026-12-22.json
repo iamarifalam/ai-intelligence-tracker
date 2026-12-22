@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T17:50:56.999260+00:00",
+  "generated_at": "2026-12-22T23:40:09.688568+00:00",
   "papers_count": 5,
   "models_count": 5,
   "papers": [
@@ -61,35 +61,35 @@
   "models": [
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "likes": 2343,
+      "likes": 2389,
       "downloads": 29753,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "likes": 4657,
-      "downloads": 152991,
-      "pipeline_tag": "image-text-to-text",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-    },
-    {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
-      "likes": 1438,
+      "likes": 1485,
       "downloads": 36579,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "likes": 4699,
+      "downloads": 152991,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 11226,
+      "likes": 11289,
       "downloads": 475674,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "likes": 809,
+      "likes": 837,
       "downloads": 11344,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
