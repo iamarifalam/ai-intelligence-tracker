@@ -1,6 +1,6 @@
 # Daily Research Summary (2026-12-24)
 
-Generated at: `2026-12-24 09:53:01 UTC`
+Generated at: `2026-12-24 17:33:36 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
@@ -33,8 +33,8 @@ Generated at: `2026-12-24 09:53:01 UTC`
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 2591 | 34632 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 1714 | 45627 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 4914 | 175509 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 11540 | 496288 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `nvidia/Nemotron-Labs-Cascade-3-30B-A3B` | `text-generation` | 969 | 14012 | [Link](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) |
+| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 2634 | 38728 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 1748 | 54301 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 4948 | 195267 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 11571 | 516189 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `nvidia/Nemotron-Labs-Cascade-3-30B-A3B` | `text-generation` | 994 | 16410 | [Link](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) |
