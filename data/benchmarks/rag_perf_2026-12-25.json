@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-25T17:29:45.924991+00:00",
+  "timestamp": "2026-12-25T23:18:55.721065+00:00",
   "metrics": {
     "num_docs": 200,
     "num_queries": 50,
     "top_k": 5,
-    "avg_latency_ms": 0.207,
-    "p95_latency_ms": 0.251,
+    "avg_latency_ms": 0.287,
+    "p95_latency_ms": 0.307,
     "hit_rate_pct": 100.0,
-    "total_time_ms": 10.43
+    "total_time_ms": 14.54
   }
 }
