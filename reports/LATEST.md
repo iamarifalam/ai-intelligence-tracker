@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-24)
+# Daily Research Summary (2026-12-25)
 
-Generated at: `2026-12-24 23:20:58 UTC`
+Generated at: `2026-12-25 09:55:53 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](http://arxiv.org/abs/2612.39769v1)
-- Authors: Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang
-- Published: `2026-12-23T18:59:57Z`
-- Summary: Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request a...
+### 1. [WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)
+- Authors: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag
+- Published: `2026-12-24T18:59:54Z`
+- Summary: Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated r...
 
-### 2. [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](http://arxiv.org/abs/2612.39768v1)
-- Authors: Yen-Jen Wang, Shuying Deng, Haozhe Jiang
-- Published: `2026-12-23T18:59:52Z`
-- Summary: We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-h...
+### 2. [WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)
+- Authors: Ying Wu, Boxuan Dong, Heshuai Li
+- Published: `2026-12-24T18:59:52Z`
+- Summary: Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, ...
 
-### 3. [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](http://arxiv.org/abs/2612.39766v1)
-- Authors: Yuxuan Zhang, Yiwen Xie, Haoxiang Cao
-- Published: `2026-12-23T18:59:41Z`
-- Summary: Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that ma...
+### 3. [RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)
+- Authors: Yuxuan Zhang, Haoxiang Cao, Weicheng Gu
+- Published: `2026-12-24T18:59:37Z`
+- Summary: Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term w...
 
-### 4. [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](http://arxiv.org/abs/2612.39754v1)
-- Authors: Jihyuk Byun, Jungmyung Wi, Geewook Kim
-- Published: `2026-12-23T18:58:02Z`
-- Summary: Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do d...
+### 4. [Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1)
+- Authors: Shengqu Cai, Jiuhai Chen, Zhiyang Xu
+- Published: `2026-12-24T18:59:21Z`
+- Summary: World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity al...
 
-### 5. [New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](http://arxiv.org/abs/2612.39749v1)
-- Authors: Shang Li, Muheng Li, Mohan Jiang
-- Published: `2026-12-23T18:56:11Z`
-- Summary: We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compres...
+### 5. [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1)
+- Authors: Zhexuan Xu, Yuchen Yan, Zuojun Li
+- Published: `2026-12-24T18:58:11Z`
+- Summary: Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 2677 | 38728 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 1780 | 54301 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 4997 | 195267 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 11609 | 516189 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `nvidia/Nemotron-Labs-Cascade-3-30B-A3B` | `text-generation` | 1018 | 16410 | [Link](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) |
+| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 1849 | 54301 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 2721 | 38728 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 5046 | 195267 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| `nvidia/Nemotron-Labs-Cascade-3-30B-A3B` | `text-generation` | 1054 | 16410 | [Link](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 11656 | 516189 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
