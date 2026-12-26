@@ -1,6 +1,6 @@
 # Daily Research Summary (2026-12-26)
 
-Generated at: `2026-12-26 16:46:14 UTC`
+Generated at: `2026-12-26 22:37:52 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
@@ -33,8 +33,8 @@ Generated at: `2026-12-26 16:46:14 UTC`
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 1988 | 74938 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 2808 | 49818 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| `zai-org/GLM-5.4` | `text-generation` | 909 | 11852 | [Link](https://huggingface.co/zai-org/GLM-5.4) |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 5163 | 222338 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 11780 | 552260 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 2022 | 74938 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 2841 | 49818 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| `zai-org/GLM-5.4` | `text-generation` | 940 | 11852 | [Link](https://huggingface.co/zai-org/GLM-5.4) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 11822 | 552260 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214` | `image-text-to-text` | 5193 | 222338 | [Link](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
