@@ -1,6 +1,6 @@
 # Daily Research Summary (2026-12-28)
 
-Generated at: `2026-12-28 10:54:01 UTC`
+Generated at: `2026-12-28 21:22:08 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
@@ -33,8 +33,8 @@ Generated at: `2026-12-28 10:54:01 UTC`
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `zai-org/GLM-5.4` | `text-generation` | 1124 | 14124 | [Link](https://huggingface.co/zai-org/GLM-5.4) |
-| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 2228 | 83905 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 2996 | 52407 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| `TelegramMessenger/TinyASR` | `automatic-speech-recognition` | 819 | 0 | [Link](https://huggingface.co/TelegramMessenger/TinyASR) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 12036 | 567520 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `zai-org/GLM-5.4` | `text-generation` | 1180 | 16497 | [Link](https://huggingface.co/zai-org/GLM-5.4) |
+| `TelegramMessenger/TinyASR` | `automatic-speech-recognition` | 1049 | 0 | [Link](https://huggingface.co/TelegramMessenger/TinyASR) |
+| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 2271 | 90848 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 3047 | 55069 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 12118 | 582664 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
