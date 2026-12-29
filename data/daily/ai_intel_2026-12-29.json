@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T10:28:58.789037+00:00",
+  "generated_at": "2026-12-29T18:31:51.002644+00:00",
   "papers_count": 5,
   "models_count": 5,
   "papers": [
@@ -61,36 +61,36 @@
   "models": [
     {
       "id": "TelegramMessenger/TinyASR",
-      "likes": 1353,
+      "likes": 1686,
       "downloads": 0,
       "pipeline_tag": "automatic-speech-recognition",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR"
     },
     {
       "id": "zai-org/GLM-5.4",
-      "likes": 1260,
-      "downloads": 16497,
+      "likes": 1285,
+      "downloads": 19682,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/zai-org/GLM-5.4"
     },
     {
-      "id": "meta-models/Muse-Glimmer-1.5-30B",
-      "likes": 2331,
-      "downloads": 90848,
-      "pipeline_tag": "image-text-to-text",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
-    },
-    {
       "id": "FermionResearch/Neutrino-2",
-      "likes": 760,
-      "downloads": 14797,
+      "likes": 871,
+      "downloads": 17366,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2"
     },
     {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "likes": 2357,
+      "downloads": 99263,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 12210,
-      "downloads": 582664,
+      "likes": 12252,
+      "downloads": 600651,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     }

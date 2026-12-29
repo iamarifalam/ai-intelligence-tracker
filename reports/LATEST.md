@@ -1,6 +1,6 @@
 # Daily Research Summary (2026-12-29)
 
-Generated at: `2026-12-29 10:28:58 UTC`
+Generated at: `2026-12-29 18:31:51 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
@@ -33,8 +33,8 @@ Generated at: `2026-12-29 10:28:58 UTC`
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `TelegramMessenger/TinyASR` | `automatic-speech-recognition` | 1353 | 0 | [Link](https://huggingface.co/TelegramMessenger/TinyASR) |
-| `zai-org/GLM-5.4` | `text-generation` | 1260 | 16497 | [Link](https://huggingface.co/zai-org/GLM-5.4) |
-| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 2331 | 90848 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| `FermionResearch/Neutrino-2` | `text-generation` | 760 | 14797 | [Link](https://huggingface.co/FermionResearch/Neutrino-2) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 12210 | 582664 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `TelegramMessenger/TinyASR` | `automatic-speech-recognition` | 1686 | 0 | [Link](https://huggingface.co/TelegramMessenger/TinyASR) |
+| `zai-org/GLM-5.4` | `text-generation` | 1285 | 19682 | [Link](https://huggingface.co/zai-org/GLM-5.4) |
+| `FermionResearch/Neutrino-2` | `text-generation` | 871 | 17366 | [Link](https://huggingface.co/FermionResearch/Neutrino-2) |
+| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 2357 | 99263 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 12252 | 600651 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
