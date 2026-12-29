@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T10:28:58.789037+00:00",
+  "papers_count": 5,
+  "models_count": 5,
+  "papers": [
+    {
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the inter...",
+      "published": "2026-12-28T18:59:43Z",
+      "url": "http://arxiv.org/abs/2612.45391v1",
+      "authors": [
+        "Merrick Lei",
+        "Yujia Zhang",
+        "Longbin Ji"
+      ]
+    },
+    {
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and cent...",
+      "published": "2026-12-28T18:59:09Z",
+      "url": "http://arxiv.org/abs/2612.45387v1",
+      "authors": [
+        "Yu-Yang Sheng",
+        "Chang-Hsun Wu",
+        "Kuei-Chun Wang"
+      ]
+    },
+    {
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank c...",
+      "published": "2026-12-28T18:59:05Z",
+      "url": "http://arxiv.org/abs/2612.45385v1",
+      "authors": [
+        "Woomin Song",
+        "JB Kim",
+        "Daewon Choi"
+      ]
+    },
+    {
+      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+      "summary": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accu...",
+      "published": "2026-12-28T18:58:01Z",
+      "url": "http://arxiv.org/abs/2612.45380v1",
+      "authors": [
+        "Kinga Tshering",
+        "Sumon Das",
+        "Shahriyar Zaman Ridoy"
+      ]
+    },
+    {
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "summary": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thous...",
+      "published": "2026-12-28T18:56:44Z",
+      "url": "http://arxiv.org/abs/2612.45376v1",
+      "authors": [
+        "Ely Sheikh"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "TelegramMessenger/TinyASR",
+      "likes": 1353,
+      "downloads": 0,
+      "pipeline_tag": "automatic-speech-recognition",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "id": "zai-org/GLM-5.4",
+      "likes": 1260,
+      "downloads": 16497,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "likes": 2331,
+      "downloads": 90848,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "likes": 760,
+      "downloads": 14797,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 12210,
+      "downloads": 582664,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    }
+  ]
+}

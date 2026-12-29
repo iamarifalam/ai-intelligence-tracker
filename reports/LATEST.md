@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-28)
+# Daily Research Summary (2026-12-29)
 
-Generated at: `2026-12-28 21:22:08 UTC`
+Generated at: `2026-12-29 10:28:58 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)
-- Authors: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag
-- Published: `2026-12-24T18:59:54Z`
-- Summary: Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated r...
+### 1. [Reelvolve: Recursively Self-Evolving Code-Video Agents](http://arxiv.org/abs/2612.45391v1)
+- Authors: Merrick Lei, Yujia Zhang, Longbin Ji
+- Published: `2026-12-28T18:59:43Z`
+- Summary: Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the inter...
 
-### 2. [WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)
-- Authors: Ying Wu, Boxuan Dong, Heshuai Li
-- Published: `2026-12-24T18:59:52Z`
-- Summary: Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, ...
+### 2. [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](http://arxiv.org/abs/2612.45387v1)
+- Authors: Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang
+- Published: `2026-12-28T18:59:09Z`
+- Summary: Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and cent...
 
-### 3. [RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)
-- Authors: Yuxuan Zhang, Haoxiang Cao, Weicheng Gu
-- Published: `2026-12-24T18:59:37Z`
-- Summary: Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term w...
+### 3. [LexA: Scaling Language Model Adaptation Beyond GPU Memory](http://arxiv.org/abs/2612.45385v1)
+- Authors: Woomin Song, JB Kim, Daewon Choi
+- Published: `2026-12-28T18:59:05Z`
+- Summary: Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank c...
 
-### 4. [Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1)
-- Authors: Shengqu Cai, Jiuhai Chen, Zhiyang Xu
-- Published: `2026-12-24T18:59:21Z`
-- Summary: World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity al...
+### 4. [Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models](http://arxiv.org/abs/2612.45380v1)
+- Authors: Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy
+- Published: `2026-12-28T18:58:01Z`
+- Summary: Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accu...
 
-### 5. [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1)
-- Authors: Zhexuan Xu, Yuchen Yan, Zuojun Li
-- Published: `2026-12-24T18:58:11Z`
-- Summary: Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators...
+### 5. [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](http://arxiv.org/abs/2612.45376v1)
+- Authors: Ely Sheikh
+- Published: `2026-12-28T18:56:44Z`
+- Summary: Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thous...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `zai-org/GLM-5.4` | `text-generation` | 1180 | 16497 | [Link](https://huggingface.co/zai-org/GLM-5.4) |
-| `TelegramMessenger/TinyASR` | `automatic-speech-recognition` | 1049 | 0 | [Link](https://huggingface.co/TelegramMessenger/TinyASR) |
-| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 2271 | 90848 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| `mistralai/NemoChonk-Nano-95B-A7B-Preview` | `image-text-to-text` | 3047 | 55069 | [Link](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 12118 | 582664 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `TelegramMessenger/TinyASR` | `automatic-speech-recognition` | 1353 | 0 | [Link](https://huggingface.co/TelegramMessenger/TinyASR) |
+| `zai-org/GLM-5.4` | `text-generation` | 1260 | 16497 | [Link](https://huggingface.co/zai-org/GLM-5.4) |
+| `meta-models/Muse-Glimmer-1.5-30B` | `image-text-to-text` | 2331 | 90848 | [Link](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| `FermionResearch/Neutrino-2` | `text-generation` | 760 | 14797 | [Link](https://huggingface.co/FermionResearch/Neutrino-2) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 12210 | 582664 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
