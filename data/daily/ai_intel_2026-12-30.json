@@ -1,95 +1,95 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T00:07:38.568302+00:00",
+  "generated_at": "2026-12-30T10:21:25.586583+00:00",
   "papers_count": 5,
   "models_count": 5,
   "papers": [
     {
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the inter...",
-      "published": "2026-12-28T18:59:43Z",
-      "url": "http://arxiv.org/abs/2612.45391v1",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping...",
+      "published": "2026-12-29T18:59:37Z",
+      "url": "http://arxiv.org/abs/2612.47187v1",
       "authors": [
-        "Merrick Lei",
-        "Yujia Zhang",
-        "Longbin Ji"
+        "Yuxuan Wu",
+        "Gus Xia"
       ]
     },
     {
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and cent...",
-      "published": "2026-12-28T18:59:09Z",
-      "url": "http://arxiv.org/abs/2612.45387v1",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight pre...",
+      "published": "2026-12-29T18:55:38Z",
+      "url": "http://arxiv.org/abs/2612.47176v1",
       "authors": [
-        "Yu-Yang Sheng",
-        "Chang-Hsun Wu",
-        "Kuei-Chun Wang"
+        "Mohamad Amin Mohamadi",
+        "Kaiyue Wen",
+        "Tianhao Wang"
       ]
     },
     {
-      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-      "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank c...",
-      "published": "2026-12-28T18:59:05Z",
-      "url": "http://arxiv.org/abs/2612.45385v1",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation,...",
+      "published": "2026-12-29T18:54:34Z",
+      "url": "http://arxiv.org/abs/2612.47173v1",
       "authors": [
-        "Woomin Song",
-        "JB Kim",
-        "Daewon Choi"
+        "Khoi Tran",
+        "Minh-Khang Tran",
+        "Minh-Hieu Duong"
       ]
     },
     {
-      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-      "summary": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accu...",
-      "published": "2026-12-28T18:58:01Z",
-      "url": "http://arxiv.org/abs/2612.45380v1",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce ...",
+      "published": "2026-12-29T18:53:44Z",
+      "url": "http://arxiv.org/abs/2612.47170v1",
       "authors": [
-        "Kinga Tshering",
-        "Sumon Das",
-        "Shahriyar Zaman Ridoy"
+        "Dongda Li",
+        "Senem Velipasalar"
       ]
     },
     {
-      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-      "summary": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thous...",
-      "published": "2026-12-28T18:56:44Z",
-      "url": "http://arxiv.org/abs/2612.45376v1",
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains ...",
+      "published": "2026-12-29T18:53:31Z",
+      "url": "http://arxiv.org/abs/2612.47169v1",
       "authors": [
-        "Ely Sheikh"
+        "Egor Surkov",
+        "Andrey Savochkin",
+        "Grigorii Gulii"
       ]
     }
   ],
   "models": [
     {
       "id": "TelegramMessenger/TinyASR",
-      "likes": 1920,
+      "likes": 2366,
       "downloads": 0,
       "pipeline_tag": "automatic-speech-recognition",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR"
     },
     {
       "id": "zai-org/GLM-5.4",
-      "likes": 1323,
+      "likes": 1372,
       "downloads": 19682,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/zai-org/GLM-5.4"
     },
     {
       "id": "FermionResearch/Neutrino-2",
-      "likes": 1010,
+      "likes": 1051,
       "downloads": 17366,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2"
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
-      "likes": 2400,
+      "likes": 2444,
       "downloads": 99263,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 12303,
+      "likes": 12373,
       "downloads": 600651,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
