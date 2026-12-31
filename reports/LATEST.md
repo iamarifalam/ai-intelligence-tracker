@@ -1,6 +1,6 @@
 # Daily Research Summary (2026-12-31)
 
-Generated at: `2026-12-31 18:25:57 UTC`
+Generated at: `2026-12-31 23:59:48 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
@@ -33,8 +33,8 @@ Generated at: `2026-12-31 18:25:57 UTC`
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `TelegramMessenger/TinyASR` | `automatic-speech-recognition` | 3636 | 0 | [Link](https://huggingface.co/TelegramMessenger/TinyASR) |
-| `openbmb/MiniCPM-o-5_5` | `any-to-any` | 928 | 702 | [Link](https://huggingface.co/openbmb/MiniCPM-o-5_5) |
-| `FermionResearch/Neutrino-2` | `text-generation` | 1226 | 19361 | [Link](https://huggingface.co/FermionResearch/Neutrino-2) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 12637 | 620206 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `sand-ai/MAGI-2` | `text-to-video` | 673 | 1113 | [Link](https://huggingface.co/sand-ai/MAGI-2) |
+| `TelegramMessenger/TinyASR` | `automatic-speech-recognition` | 3726 | 0 | [Link](https://huggingface.co/TelegramMessenger/TinyASR) |
+| `openbmb/MiniCPM-o-5_5` | `any-to-any` | 949 | 3182 | [Link](https://huggingface.co/openbmb/MiniCPM-o-5_5) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 12669 | 639930 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `FermionResearch/Neutrino-2` | `text-generation` | 1240 | 21384 | [Link](https://huggingface.co/FermionResearch/Neutrino-2) |
+| `sand-ai/MAGI-2` | `text-to-video` | 680 | 1919 | [Link](https://huggingface.co/sand-ai/MAGI-2) |
