@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T00:20:46.925159+00:00",
+  "papers_count": 5,
+  "models_count": 5,
+  "papers": [
+    {
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping...",
+      "published": "2026-12-29T18:59:37Z",
+      "url": "http://arxiv.org/abs/2612.47187v1",
+      "authors": [
+        "Yuxuan Wu",
+        "Gus Xia"
+      ]
+    },
+    {
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight pre...",
+      "published": "2026-12-29T18:55:38Z",
+      "url": "http://arxiv.org/abs/2612.47176v1",
+      "authors": [
+        "Mohamad Amin Mohamadi",
+        "Kaiyue Wen",
+        "Tianhao Wang"
+      ]
+    },
+    {
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation,...",
+      "published": "2026-12-29T18:54:34Z",
+      "url": "http://arxiv.org/abs/2612.47173v1",
+      "authors": [
+        "Khoi Tran",
+        "Minh-Khang Tran",
+        "Minh-Hieu Duong"
+      ]
+    },
+    {
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce ...",
+      "published": "2026-12-29T18:53:44Z",
+      "url": "http://arxiv.org/abs/2612.47170v1",
+      "authors": [
+        "Dongda Li",
+        "Senem Velipasalar"
+      ]
+    },
+    {
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains ...",
+      "published": "2026-12-29T18:53:31Z",
+      "url": "http://arxiv.org/abs/2612.47169v1",
+      "authors": [
+        "Egor Surkov",
+        "Andrey Savochkin",
+        "Grigorii Gulii"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "TelegramMessenger/TinyASR",
+      "likes": 3066,
+      "downloads": 0,
+      "pipeline_tag": "automatic-speech-recognition",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "likes": 1166,
+      "downloads": 19361,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    },
+    {
+      "id": "openbmb/MiniCPM-o-5_5",
+      "likes": 724,
+      "downloads": 702,
+      "pipeline_tag": "any-to-any",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    },
+    {
+      "id": "zai-org/GLM-5.4",
+      "likes": 1424,
+      "downloads": 23342,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 12488,
+      "downloads": 620206,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    }
+  ]
+}
