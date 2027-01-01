@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T10:43:52.567912+00:00",
+  "generated_at": "2027-01-01T18:44:30.719927+00:00",
   "papers_count": 5,
   "models_count": 5,
   "papers": [
@@ -61,38 +61,38 @@
   "models": [
     {
       "id": "TelegramMessenger/TinyASR",
-      "likes": 3890,
-      "downloads": 0,
+      "likes": 4089,
+      "downloads": 284439,
       "pipeline_tag": "automatic-speech-recognition",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR"
     },
     {
       "id": "openbmb/MiniCPM-o-5_5",
-      "likes": 995,
-      "downloads": 3182,
+      "likes": 1036,
+      "downloads": 6204,
       "pipeline_tag": "any-to-any",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 12728,
-      "downloads": 639930,
+      "likes": 12782,
+      "downloads": 657885,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
       "id": "sand-ai/MAGI-2",
-      "likes": 699,
-      "downloads": 1919,
+      "likes": 719,
+      "downloads": 3198,
       "pipeline_tag": "text-to-video",
       "url": "https://huggingface.co/sand-ai/MAGI-2"
     },
     {
-      "id": "FermionResearch/Neutrino-2",
-      "likes": 1256,
-      "downloads": 21384,
-      "pipeline_tag": "text-generation",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+      "id": "neuphonic/neutts-mini-1",
+      "likes": 1055,
+      "downloads": 24637,
+      "pipeline_tag": "text-to-speech",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1"
     }
   ]
 }
