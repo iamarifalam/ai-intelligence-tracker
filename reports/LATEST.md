@@ -1,40 +1,40 @@
-# Daily Research Summary (2026-12-31)
+# Daily Research Summary (2027-01-01)
 
-Generated at: `2026-12-31 23:59:48 UTC`
+Generated at: `2027-01-01 10:43:52 UTC`
 
 ## arXiv Papers (cs.AI, cs.CL, cs.LG)
 
-### 1. [AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1)
-- Authors: Xuchuan Chen, Zekun Qi, Yintianrun Zhang
-- Published: `2026-12-30T18:59:49Z`
-- Summary: Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spati...
+### 1. [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)
+- Authors: Samarth Raina, Vidhi Bhutani, Raj Milind Taware
+- Published: `2026-12-31T18:57:20Z`
+- Summary: Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effect...
 
-### 2. [In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1)
-- Authors: Mu Nan, Changmin Chen, Chenghan Xie
-- Published: `2026-12-30T18:59:37Z`
-- Summary: Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subjec...
+### 2. [High-dimensional Bayesian Inversion with Black-box Simulators](http://arxiv.org/abs/2612.51164v1)
+- Authors: Dhruv V. Patel, Jonghyun Lee, Matthew W. Farthing
+- Published: `2026-12-31T18:53:58Z`
+- Summary: Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-t...
 
-### 3. [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1)
-- Authors: Chao Zhang, Abe Davis
-- Published: `2026-12-30T18:58:26Z`
-- Summary: AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with...
+### 3. [Supervised extrapolation of quantum many-body eigenstates with neural networks](http://arxiv.org/abs/2612.51148v1)
+- Authors: Shouvik Sur, Sayan Mitra, Chandan Setty
+- Published: `2026-12-31T18:50:58Z`
+- Summary: Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum state...
 
-### 4. [Weight-Space 3D Object Localization on Real-World NeRFs](http://arxiv.org/abs/2612.49149v1)
-- Authors: Azeez Abdikarim, Simon Matern, Olaf Hellwich
-- Published: `2026-12-30T18:58:13Z`
-- Summary: We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted...
+### 4. [Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](http://arxiv.org/abs/2612.51130v1)
+- Authors: Oliver Zahn
+- Published: `2026-12-31T18:45:25Z`
+- Summary: Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapienc...
 
-### 5. [Steering and certified editing with nearest prototypes](http://arxiv.org/abs/2612.49148v1)
-- Authors: Akshay Balsubramani
-- Published: `2026-12-30T18:58:07Z`
-- Summary: Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that bring...
+### 5. [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](http://arxiv.org/abs/2612.51122v1)
+- Authors: Ciem Cornelissen, Sam Leroux, Pieter Simoens
+- Published: `2026-12-31T18:42:34Z`
+- Summary: World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names th...
 
 ## Trending Models (Hugging Face)
 
 | Model ID | Pipeline | Likes | Downloads | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| `TelegramMessenger/TinyASR` | `automatic-speech-recognition` | 3726 | 0 | [Link](https://huggingface.co/TelegramMessenger/TinyASR) |
-| `openbmb/MiniCPM-o-5_5` | `any-to-any` | 949 | 3182 | [Link](https://huggingface.co/openbmb/MiniCPM-o-5_5) |
-| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 12669 | 639930 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| `FermionResearch/Neutrino-2` | `text-generation` | 1240 | 21384 | [Link](https://huggingface.co/FermionResearch/Neutrino-2) |
-| `sand-ai/MAGI-2` | `text-to-video` | 680 | 1919 | [Link](https://huggingface.co/sand-ai/MAGI-2) |
+| `TelegramMessenger/TinyASR` | `automatic-speech-recognition` | 3890 | 0 | [Link](https://huggingface.co/TelegramMessenger/TinyASR) |
+| `openbmb/MiniCPM-o-5_5` | `any-to-any` | 995 | 3182 | [Link](https://huggingface.co/openbmb/MiniCPM-o-5_5) |
+| `Qwen/Qwen4-35B-A3B` | `image-text-to-text` | 12728 | 639930 | [Link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| `sand-ai/MAGI-2` | `text-to-video` | 699 | 1919 | [Link](https://huggingface.co/sand-ai/MAGI-2) |
+| `FermionResearch/Neutrino-2` | `text-generation` | 1256 | 21384 | [Link](https://huggingface.co/FermionResearch/Neutrino-2) |
