@@ -1,0 +1,12 @@
+{
+  "timestamp": "2027-01-02T00:29:00.819675+00:00",
+  "metrics": {
+    "num_docs": 200,
+    "num_queries": 50,
+    "top_k": 5,
+    "avg_latency_ms": 0.314,
+    "p95_latency_ms": 0.333,
+    "hit_rate_pct": 100.0,
+    "total_time_ms": 15.81
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T00:29:00.721764+00:00",
+  "papers_count": 5,
+  "models_count": 5,
+  "papers": [
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effect...",
+      "published": "2026-12-31T18:57:20Z",
+      "url": "http://arxiv.org/abs/2612.51184v1",
+      "authors": [
+        "Samarth Raina",
+        "Vidhi Bhutani",
+        "Raj Milind Taware"
+      ]
+    },
+    {
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-t...",
+      "published": "2026-12-31T18:53:58Z",
+      "url": "http://arxiv.org/abs/2612.51164v1",
+      "authors": [
+        "Dhruv V. Patel",
+        "Jonghyun Lee",
+        "Matthew W. Farthing"
+      ]
+    },
+    {
+      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+      "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum state...",
+      "published": "2026-12-31T18:50:58Z",
+      "url": "http://arxiv.org/abs/2612.51148v1",
+      "authors": [
+        "Shouvik Sur",
+        "Sayan Mitra",
+        "Chandan Setty"
+      ]
+    },
+    {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapienc...",
+      "published": "2026-12-31T18:45:25Z",
+      "url": "http://arxiv.org/abs/2612.51130v1",
+      "authors": [
+        "Oliver Zahn"
+      ]
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names th...",
+      "published": "2026-12-31T18:42:34Z",
+      "url": "http://arxiv.org/abs/2612.51122v1",
+      "authors": [
+        "Ciem Cornelissen",
+        "Sam Leroux",
+        "Pieter Simoens"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "TelegramMessenger/TinyASR",
+      "likes": 4207,
+      "downloads": 284439,
+      "pipeline_tag": "automatic-speech-recognition",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "id": "openbmb/MiniCPM-o-5_5",
+      "likes": 1083,
+      "downloads": 6204,
+      "pipeline_tag": "any-to-any",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "likes": 12851,
+      "downloads": 657885,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "sand-ai/MAGI-2",
+      "likes": 749,
+      "downloads": 3198,
+      "pipeline_tag": "text-to-video",
+      "url": "https://huggingface.co/sand-ai/MAGI-2"
+    },
+    {
+      "id": "neuphonic/neutts-mini-1",
+      "likes": 1096,
+      "downloads": 24637,
+      "pipeline_tag": "text-to-speech",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1"
+    }
+  ]
+}
