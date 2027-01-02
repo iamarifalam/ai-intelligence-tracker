@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T00:29:00.721764+00:00",
+  "generated_at": "2027-01-02T09:56:19.498689+00:00",
   "papers_count": 5,
   "models_count": 5,
   "papers": [
@@ -61,35 +61,35 @@
   "models": [
     {
       "id": "TelegramMessenger/TinyASR",
-      "likes": 4207,
+      "likes": 4356,
       "downloads": 284439,
       "pipeline_tag": "automatic-speech-recognition",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR"
     },
     {
       "id": "openbmb/MiniCPM-o-5_5",
-      "likes": 1083,
+      "likes": 1125,
       "downloads": 6204,
       "pipeline_tag": "any-to-any",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
-      "likes": 12851,
+      "likes": 12916,
       "downloads": 657885,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
       "id": "sand-ai/MAGI-2",
-      "likes": 749,
+      "likes": 776,
       "downloads": 3198,
       "pipeline_tag": "text-to-video",
       "url": "https://huggingface.co/sand-ai/MAGI-2"
     },
     {
       "id": "neuphonic/neutts-mini-1",
-      "likes": 1096,
+      "likes": 1125,
       "downloads": 24637,
       "pipeline_tag": "text-to-speech",
       "url": "https://huggingface.co/neuphonic/neutts-mini-1"
